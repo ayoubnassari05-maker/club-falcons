@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>نادي الصقور للفنون القتالية - FSJESK</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --main-blue: #1a73e8;
+            --dark-bg: #0b0b0b;
+            --card-bg: #1a1a1a;
+            --text-white: #ffffff;
+        }
+
+        body {
+            background-color: var(--dark-bg);
+            color: var(--text-white);
+            font-family: 'Cairo', sans-serif;
+            margin: 0;
+            line-height: 1.6;
+        }
+
+        /* Header */
+        header {
+            background: linear-gradient(90deg, #001f3f, #000000);
+            padding: 15px 5%;
+            border-bottom: 2px solid var(--main-blue);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .logo { font-size: 1.5rem; font-weight: bold; color: var(--main-blue); }
+        nav ul { list-style: none; display: flex; gap: 20px; margin: 0; }
+        nav a { color: white; text-decoration: none; font-weight: bold; }
+
+        /* Hero Section */
+        .hero {
+            height: 80vh;
+            background: linear-gradient(rgba(0,0,0,0.8), rgba(0,0,0,0.8)), url('https://images.unsplash.com/photo-1552072092-7f9b8d63efcb?q=80&w=2070'); /* صورة افتراضية */
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 20px;
+        }
+
+        .hero h1 { font-size: 3rem; margin-bottom: 10px; color: var(--main-blue); }
+        .motto { font-style: italic; font-size: 1.2rem; color: #ccc; margin-bottom: 20px; }
+        .staff { background: rgba(26, 115, 232, 0.2); padding: 10px 20px; border-radius: 50px; }
+
+        /* Sections */
+        .container { padding: 60px 10%; }
+        h2 { text-align: center; border-right: 5px solid var(--main-blue); padding-right: 15px; margin-bottom: 40px; }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: var(--card-bg);
+            padding: 25px;
+            border-radius: 15px;
+            text-align: center;
+            border: 1px solid #333;
+            transition: 0.3s;
+        }
+
+        .card:hover { transform: translateY(-10px); border-color: var(--main-blue); }
+
+        /* Gear Section */
+        .gear-img { width: 100px; height: 100px; margin-bottom: 15px; filter: invert(1); }
+
+        footer {
+            background: #000;
+            text-align: center;
+            padding: 30px;
+            border-top: 1px solid #333;
+        }
+
+        .btn {
+            background: var(--main-blue);
+            color: white;
+            padding: 12px 30px;
+            border-radius: 5px;
+            text-decoration: none;
+            display: inline-block;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">نادي الصقور 🦅</div>
+        <nav>
+            <ul>
+                <li><a href="#home">الرئيسية</a></li>
+                <li><a href="#sports">الرياضات</a></li>
+                <li><a href="#gear">اللوازم</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <h1>نادي الصقور للفنون القتالية المختلطة</h1>
+        <p class="motto">"الانضباط هو من يصنع الأبطال.. ليس الموهبة"</p>
+        <div class="staff">
+            <span>الرئيس: **محمد ياسين**</span> | 
+            <span>نائب الرئيس: **أيوب النصاري**</span>
+        </div>
+        <p>بكلية قلعة السراغنة - جامعة القاضي عياض</p>
+        <a href="https://www.instagram.com/clubfalcons_fsjesks" target="_blank" class="btn">تابعنا على انستغرام</a>
+    </section>
+
+    <section id="sports" class="container">
+        <h2>الرياضات التي نقدمها</h2>
+        <div class="grid">
+            <div class="card"><h3>MMA</h3><p>دمج فنون الضرب والاشتباك.</p></div>
+            <div class="card"><h3>Muay-Thai</h3><p>فن الأطراف الثمانية.</p></div>
+            <div class="card"><h3>Jiu-Jitsu</h3><p>السيطرة والاشتباك الأرضي.</p></div>
+            <div class="card"><h3>Wrestling</h3><p>قواعد المصارعة الحرة.</p></div>
+            <div class="card"><h3>Boxing</h3><p>إتقان تقنيات اللكم.</p></div>
+            <div class="card"><h3>Self-Defense</h3><p>مهارات حماية النفس.</p></div>
+        </div>
+    </section>
+
+    <section id="gear" class="container" style="background: #111;">
+        <h2>لوازم العمل المطلوبة</h2>
+        <div class="grid">
+            <div class="card">
+                <h4>Gloves</h4>
+                <p>قفازات التدريب (10oz - 14oz)</p>
+            </div>
+            <div class="card">
+                <h4>Hand Wraps</h4>
+                <p>باندات لحماية مفاصل اليد</p>
+            </div>
+            <div class="card">
+                <h4>Shin Guards</h4>
+                <p>واقي الساق لتمارين الركل</p>
+            </div>
+            <div class="card">
+                <h4>Mouthguard</h4>
+                <p>واقي الفم للحماية الكاملة</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>نادي الصقور - كلية قلعة السراغنة 🦅</p>
+        <p><a href="https://www.fsjesk.uca.ma" style="color: gray;">الموقع الرسمي للكلية</a></p>
+    </footer>
+
+</body>
+</html>
